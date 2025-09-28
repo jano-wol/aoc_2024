@@ -11,7 +11,7 @@ lake build
 ```
 from the root of the repo.
 
-After successful build, to run a single solution (example for day 01), call:
+After successful build, to run a single solution (e.g. day01), call:
 ```bash
 .lake/build/bin/day01 Aoc/input/input_01_1
 ```
